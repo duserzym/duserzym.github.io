@@ -10,6 +10,7 @@ project_categories:
   - Laboratory tools
   - Modeling and analysis
   - Teaching resources
+  - Creative projects
 project_category_intros:
   U–Pb workflow: "Linked open-source apps for U–Pb geochronology, from laser-ablation spot dates to ID-TIMS on plucked grains. Results meet in the lab database and in UPb Lab, and a shared reference-material library sits underneath."
 project_category_pipelines:
