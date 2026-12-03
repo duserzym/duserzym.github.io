@@ -101,8 +101,8 @@
   url: https://duserzym.github.io/filament/
   category: U–Pb workflow
   label: Raw ID-TIMS data
-  description: Review raw IsotopX Isoprobe-T ID-TIMS runs, inspect and filter cycles, and hand cycle-filtered ratios to ID-TIMS Reduction.
-  detail: Python · PySide6 · ID-TIMS
+  description: Review raw IsotopX Isoprobe-T ID-TIMS runs, inspect and filter cycles with a recorded history, and hand full-precision ratios to ID-TIMS Reduction or publish them to upbdb.
+  detail: Python · PySide6 · ID-TIMS · MIT
   github_repo: duserzym/filament
   links:
     - label: Manual
@@ -123,8 +123,8 @@
   url: https://duserzym.github.io/IDTIMS_UPbRPy/
   category: U–Pb workflow
   label: ID-TIMS reduction
-  description: Isotope-dilution TIMS U–Pb reduction from measured ratios to dates, with spike and Th corrections, as a Python package and desktop app, plus an offline walkthrough of the derivation.
-  detail: Python · PySide6 · ID-TIMS
+  description: Isotope-dilution TIMS U–Pb reduction from measured ratios to dates, with tracer, blank, common Pb and Th corrections, as a Python package and desktop app, plus an offline walkthrough of the derivation.
+  detail: Python · PySide6 · ID-TIMS · MIT
   github_repo: duserzym/IDTIMS_UPbRPy
   links:
     - label: Manual
