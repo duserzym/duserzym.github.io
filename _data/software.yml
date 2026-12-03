@@ -343,11 +343,3 @@
   label: Learning resources
   description: Course notes and lecture materials on rock magnetometry.
   detail: Lecture notes · Rock magnetism
-
-- name: Zircon World
-  icon: /assets/img/projects/zircon-world/icon.webp
-  url: /projects/zircon-world/
-  category: Creative projects
-  label: Lab artwork
-  description: Zircon cartoons digitized from hand-drawn sticky notes and arranged as they appeared on the wall.
-  detail: 32 cartoons and the hand-lettered title
