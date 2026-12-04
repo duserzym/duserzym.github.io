@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Zircon World
-img: assets/img/projects/zircon-world/original.jpg
+img: assets/img/projects/zircon-world/original-photo.jpg
 permalink: /projects/zircon-world/
 ---
 
@@ -12,8 +12,8 @@ permalink: /projects/zircon-world/
 <section class="my-4" aria-labelledby="original-photo">
   <h2 id="original-photo">Original photograph</h2>
   <figure class="mt-3">
-    <a href="{{ '/assets/img/projects/zircon-world/original.jpg' | relative_url }}" aria-label="Open the full-size original photograph">
-      <img class="img-fluid rounded d-block mx-auto" src="{{ '/assets/img/projects/zircon-world/original.jpg' | relative_url }}" width="1294" height="722" alt="Hand-drawn zircon cartoons on yellow sticky notes arranged on a wall around a handwritten Zircon World title.">
+    <a href="{{ '/assets/img/projects/zircon-world/original-photo.jpg' | relative_url }}" aria-label="Open the full-size original photograph">
+      <img class="img-fluid rounded d-block mx-auto" src="{{ '/assets/img/projects/zircon-world/original-photo.jpg' | relative_url }}" width="654" height="360" alt="Hand-drawn zircon cartoons on yellow sticky notes arranged on a wall around a handwritten Zircon World title.">
     </a>
   </figure>
 </section>
