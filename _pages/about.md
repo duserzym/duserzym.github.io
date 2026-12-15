@@ -57,9 +57,8 @@ nav: false
     <p>Tools for reconstructing Earth’s past and making measurements in the lab.</p>
   </div>
   <div class="software-grid software-grid-featured">
-    {% assign featured_projects = site.data.software | where: "pinned", true %}
-    {% for project in featured_projects %}
-      {% include software_card.html compact=true %}
+    {% for project in site.data.featured %}
+      {% include software_card.html %}
     {% endfor %}
   </div>
   <div class="project-browse">

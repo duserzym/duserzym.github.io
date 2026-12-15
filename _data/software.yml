@@ -178,7 +178,6 @@
   label: Plate reconstructions
   description: Visualize GPlates rotation hierarchies as cladograms, track reference-frame changes, and identify disconnected plates.
   detail: Python · GPlates · Visualization
-  pinned: true
 
 - name: ASC Oven Control
   icon: /assets/img/software/asc-oven.png
@@ -187,7 +186,6 @@
   label: Thermal experiments
   description: A desktop interface for the ASC thermal oven, with coordinated three-zone temperature control and run logging.
   detail: Python · PySide6 · Instrument control
-  pinned: true
 
 - name: "RapidPy"
   icon: "/assets/img/software/rapidpy.svg"
@@ -199,10 +197,6 @@
   description: "Run the RAPID magnetometer with a sample queue, changer control, SQUID measurements with holder correction, and AF demagnetization in tiled panels. Replaces the VB6 Paleomag program."
   detail: "Python · PySide6 · Pilot · GPL-3.0"
   github_repo: "Institute-for-Rock-Magnetism/RAPID"
-  pinned: true
-  compact_label: "Paleomagnetic measurements"
-  compact_description: "Software for paleomagnetic instrument control."
-  compact_detail: "Instrument control"
   links:
     - label: "Website"
       url: "https://institute-for-rock-magnetism.github.io/RAPID/"
