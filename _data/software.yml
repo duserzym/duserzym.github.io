@@ -191,7 +191,7 @@
 
 - name: RapidPy
   icon: /assets/img/software/rapidpy-handler-centered.png
-  url: https://github.com/duserzym/RAPID
+  url: https://github.com/Institute-for-Rock-Magnetism/RAPID
   category: Laboratory tools
   label: Paleomagnetic measurements
   description: Software for paleomagnetic instrument control.
