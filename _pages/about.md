@@ -59,7 +59,7 @@ nav: false
   <div class="software-grid software-grid-featured">
     {% assign featured_projects = site.data.software | where: "pinned", true %}
     {% for project in featured_projects %}
-      {% include software_card.html %}
+      {% include software_card.html compact=true %}
     {% endfor %}
   </div>
   <div class="project-browse">

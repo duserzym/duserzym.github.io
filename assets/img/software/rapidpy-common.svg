@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="rapidpy-common-title rapidpy-common-desc">
+  <title id="rapidpy-common-title">RapidPy Common shared code library icon</title>
+  <desc id="rapidpy-common-desc">Three stacked isometric milky-white frosted-glass diamond layers on a pale cool grey tile, framed by medium slate and deep slate lower layers beneath a maroon-accented top layer with a central gold diamond.</desc>
+  <defs>
+    <!-- Uniform pale cool grey tile (subtle vertical lightness shift, ΔL = 3.3%) -->
+    <linearGradient id="rapidpy-common-tile-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ebf0f6"/>
+      <stop offset="100%" stop-color="#e1e7ef"/>
+    </linearGradient>
+
+    <!-- Primary milky-white translucent glass fill (135 deg top-left light) -->
+    <linearGradient id="rapidpy-common-glass-fill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.74"/>
+      <stop offset="55%" stop-color="#f7fafe" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#edf2f8" stop-opacity="0.48"/>
+    </linearGradient>
+
+    <!-- Elevated secondary milky-white glass fill -->
+    <linearGradient id="rapidpy-common-glass-elev" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.84"/>
+      <stop offset="55%" stop-color="#fafcfe" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#f0f4fa" stop-opacity="0.60"/>
+    </linearGradient>
+
+    <!-- Clean even diagonal sheen (linear only, no radial orbs or blobs) -->
+    <linearGradient id="rapidpy-common-glass-sheen" x1="0" y1="0" x2="0.82" y2="0.82">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.54"/>
+      <stop offset="38%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="68%" stop-color="#ffffff" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <!-- Crisp top-left inner glass bevel -->
+    <linearGradient id="rapidpy-common-glass-inner" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="28%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.0"/>
+      <stop offset="100%" stop-color="#94a3b8" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <!-- Crisp white top-left glass hairline rim -->
+    <linearGradient id="rapidpy-common-glass-rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1.0"/>
+      <stop offset="38%" stop-color="#ffffff" stop-opacity="0.88"/>
+      <stop offset="66%" stop-color="#dce4ef" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#9fb0c6" stop-opacity="0.82"/>
+    </linearGradient>
+
+    <!-- Soft neutral drop shadows for floating glass panels -->
+    <filter id="rapidpy-common-panel-shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#1e293b" flood-opacity="0.21"/>
+    </filter>
+    <filter id="rapidpy-common-elev-shadow" x="-45%" y="-45%" width="190%" height="190%">
+      <feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#1e293b" flood-opacity="0.18"/>
+    </filter>
+    <clipPath id="rapidpy-common-bot-clip"><path d="M 238.0 282.2 Q 256.0 274.0 274.0 282.2 L 388.0 333.8 Q 406.0 342.0 388.0 350.2 L 274.0 401.8 Q 256.0 410.0 238.0 401.8 L 124.0 350.2 Q 106.0 342.0 124.0 333.8 Z"/></clipPath>
+    <clipPath id="rapidpy-common-mid-clip"><path d="M 238.0 196.2 Q 256.0 188.0 274.0 196.2 L 388.0 247.8 Q 406.0 256.0 388.0 264.2 L 274.0 315.8 Q 256.0 324.0 238.0 315.8 L 124.0 264.2 Q 106.0 256.0 124.0 247.8 Z"/></clipPath>
+    <clipPath id="rapidpy-common-top-clip"><path d="M 238.0 110.2 Q 256.0 102.0 274.0 110.2 L 388.0 161.8 Q 406.0 170.0 388.0 178.2 L 274.0 229.8 Q 256.0 238.0 238.0 229.8 L 124.0 178.2 Q 106.0 170.0 124.0 161.8 Z"/></clipPath>
+  </defs>
+  <!-- Base Tile -->
+  <rect x="24" y="24" width="464" height="464" rx="104" fill="url(#rapidpy-common-tile-bg)"/>
+  <!-- Milky Glass Panel (bot-clip) -->
+  <path d="M 238.0 282.2 Q 256.0 274.0 274.0 282.2 L 388.0 333.8 Q 406.0 342.0 388.0 350.2 L 274.0 401.8 Q 256.0 410.0 238.0 401.8 L 124.0 350.2 Q 106.0 342.0 124.0 333.8 Z" fill="url(#rapidpy-common-glass-fill)" filter="url(#rapidpy-common-panel-shadow)"/>
+  <g clip-path="url(#rapidpy-common-bot-clip)">
+    <path d="M 238.0 282.2 Q 256.0 274.0 274.0 282.2 L 388.0 333.8 Q 406.0 342.0 388.0 350.2 L 274.0 401.8 Q 256.0 410.0 238.0 401.8 L 124.0 350.2 Q 106.0 342.0 124.0 333.8 Z" fill="url(#rapidpy-common-glass-sheen)"/>
+    <path d="M 238.0 282.2 Q 256.0 274.0 274.0 282.2 L 388.0 333.8 Q 406.0 342.0 388.0 350.2 L 274.0 401.8 Q 256.0 410.0 238.0 401.8 L 124.0 350.2 Q 106.0 342.0 124.0 333.8 Z" fill="none" stroke="url(#rapidpy-common-glass-inner)" stroke-width="7"/>
+  </g>
+  <path d="M 238.0 282.2 Q 256.0 274.0 274.0 282.2 L 388.0 333.8 Q 406.0 342.0 388.0 350.2 L 274.0 401.8 Q 256.0 410.0 238.0 401.8 L 124.0 350.2 Q 106.0 342.0 124.0 333.8 Z" fill="none" stroke="url(#rapidpy-common-glass-rim)" stroke-width="3.6" stroke-linejoin="round"/>
+  <!-- Bottom Layer Structural Rim -->
+  <path d="M 238.0 282.2 Q 256.0 274.0 274.0 282.2 L 388.0 333.8 Q 406.0 342.0 388.0 350.2 L 274.0 401.8 Q 256.0 410.0 238.0 401.8 L 124.0 350.2 Q 106.0 342.0 124.0 333.8 Z" fill="none" stroke="#5a6b82" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Milky Glass Panel (mid-clip) -->
+  <path d="M 238.0 196.2 Q 256.0 188.0 274.0 196.2 L 388.0 247.8 Q 406.0 256.0 388.0 264.2 L 274.0 315.8 Q 256.0 324.0 238.0 315.8 L 124.0 264.2 Q 106.0 256.0 124.0 247.8 Z" fill="url(#rapidpy-common-glass-elev)" filter="url(#rapidpy-common-elev-shadow)"/>
+  <g clip-path="url(#rapidpy-common-mid-clip)">
+    <path d="M 238.0 196.2 Q 256.0 188.0 274.0 196.2 L 388.0 247.8 Q 406.0 256.0 388.0 264.2 L 274.0 315.8 Q 256.0 324.0 238.0 315.8 L 124.0 264.2 Q 106.0 256.0 124.0 247.8 Z" fill="url(#rapidpy-common-glass-sheen)"/>
+    <path d="M 238.0 196.2 Q 256.0 188.0 274.0 196.2 L 388.0 247.8 Q 406.0 256.0 388.0 264.2 L 274.0 315.8 Q 256.0 324.0 238.0 315.8 L 124.0 264.2 Q 106.0 256.0 124.0 247.8 Z" fill="none" stroke="url(#rapidpy-common-glass-inner)" stroke-width="7"/>
+  </g>
+  <path d="M 238.0 196.2 Q 256.0 188.0 274.0 196.2 L 388.0 247.8 Q 406.0 256.0 388.0 264.2 L 274.0 315.8 Q 256.0 324.0 238.0 315.8 L 124.0 264.2 Q 106.0 256.0 124.0 247.8 Z" fill="none" stroke="url(#rapidpy-common-glass-rim)" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Middle Layer Structural Rim -->
+  <path d="M 238.0 196.2 Q 256.0 188.0 274.0 196.2 L 388.0 247.8 Q 406.0 256.0 388.0 264.2 L 274.0 315.8 Q 256.0 324.0 238.0 315.8 L 124.0 264.2 Q 106.0 256.0 124.0 247.8 Z" fill="none" stroke="#2c3a4f" stroke-width="14" stroke-linejoin="round"/>
+  <!-- Milky Glass Panel (top-clip) -->
+  <path d="M 238.0 110.2 Q 256.0 102.0 274.0 110.2 L 388.0 161.8 Q 406.0 170.0 388.0 178.2 L 274.0 229.8 Q 256.0 238.0 238.0 229.8 L 124.0 178.2 Q 106.0 170.0 124.0 161.8 Z" fill="url(#rapidpy-common-glass-elev)" filter="url(#rapidpy-common-elev-shadow)"/>
+  <g clip-path="url(#rapidpy-common-top-clip)">
+    <path d="M 238.0 110.2 Q 256.0 102.0 274.0 110.2 L 388.0 161.8 Q 406.0 170.0 388.0 178.2 L 274.0 229.8 Q 256.0 238.0 238.0 229.8 L 124.0 178.2 Q 106.0 170.0 124.0 161.8 Z" fill="url(#rapidpy-common-glass-sheen)"/>
+    <path d="M 238.0 110.2 Q 256.0 102.0 274.0 110.2 L 388.0 161.8 Q 406.0 170.0 388.0 178.2 L 274.0 229.8 Q 256.0 238.0 238.0 229.8 L 124.0 178.2 Q 106.0 170.0 124.0 161.8 Z" fill="none" stroke="url(#rapidpy-common-glass-inner)" stroke-width="7"/>
+  </g>
+  <path d="M 238.0 110.2 Q 256.0 102.0 274.0 110.2 L 388.0 161.8 Q 406.0 170.0 388.0 178.2 L 274.0 229.8 Q 256.0 238.0 238.0 229.8 L 124.0 178.2 Q 106.0 170.0 124.0 161.8 Z" fill="none" stroke="url(#rapidpy-common-glass-rim)" stroke-width="3.2" stroke-linejoin="round"/>
+  <!-- Top Accented Layer Rim & Gold Core Diamond -->
+  <path d="M 238.0 110.2 Q 256.0 102.0 274.0 110.2 L 388.0 161.8 Q 406.0 170.0 388.0 178.2 L 274.0 229.8 Q 256.0 238.0 238.0 229.8 L 124.0 178.2 Q 106.0 170.0 124.0 161.8 Z" fill="none" stroke="#881337" stroke-width="16" stroke-linejoin="round"/>
+  <path d="M 250.0 150.8 Q 256.0 148.0 262.0 150.8 L 298.0 167.2 Q 304.0 170.0 298.0 172.8 L 262.0 189.2 Q 256.0 192.0 250.0 189.2 L 214.0 172.8 Q 208.0 170.0 214.0 167.2 Z" fill="#c07f0c"/>
+  <!-- Thin Tile Border -->
+  <rect x="26.0" y="26.0" width="460.0" height="460.0" rx="102.0" fill="none" stroke="#98a7bc" stroke-width="4.0"/>
+</svg>

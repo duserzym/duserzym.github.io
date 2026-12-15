@@ -7,11 +7,13 @@ nav: true
 nav_order: 2
 project_categories:
   - U–Pb workflow
+  - RapidPy suite
   - Laboratory tools
   - Modeling and analysis
   - Teaching resources
 project_category_intros:
   U–Pb workflow: "Linked open-source apps for U–Pb geochronology, from laser-ablation spot dates to ID-TIMS on plucked grains. Results meet in the lab database and in UPb Lab, and a shared reference-material library sits underneath."
+  RapidPy suite: "Open-source Python apps from the Institute for Rock Magnetism replace the VB6 software of the RAPID automated superconducting rock magnetometer. RapidPy is the integrated app; each module has its own repository and version and is pinned in RAPID."
 project_category_pipelines:
   U–Pb workflow:
     - app: GrainAtlas
@@ -30,7 +32,29 @@ project_category_pipelines:
       action: ratios to dates
     - app: UPb Lab
       action: review TIMS fractions
+  RapidPy suite:
+    - app: COM Port Mapper
+      action: find the serial ports
+    - app: ADwin Tester
+      action: check the board and wiring
+    - app: AF Tuner
+      action: tune the AF coils
+    - app: Gaussmeter Control
+      action: measure the coil field
+    - app: XYZ Control
+      action: check the sample changer
+    - app: Sample Prep Queue Builder
+      action: build the sample queue
+    - app: RapidPy
+      action: run the measurements
+    - app: DataViewer
+      action: inspect the results
 project_subcategories:
+  RapidPy suite:
+    - Integrated app and shared code
+    - Sample handling and measurement
+    - Fields and demagnetization
+    - Setup and diagnostics
   Teaching resources:
     - Geochemistry
     - Geophysics
