@@ -1,6 +1,7 @@
 name: deploy
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - master
@@ -19,6 +20,8 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
     - name: Checkout code
       uses: actions/checkout@v6
@@ -41,13 +44,25 @@ jobs:
         git config --global user.name "GitHub Action"
         git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
         if [[ ${GITHUB_REF} = refs/pull/*/merge ]]; then # pull request
-          echo "::set-output name=SRC_BRANCH::${GITHUB_HEAD_REF}"
-          echo "::set-output name=NO_PUSH::--no-push"
+          echo "SRC_BRANCH=${GITHUB_HEAD_REF}" >> "$GITHUB_OUTPUT"
+          echo "NO_PUSH=--no-push" >> "$GITHUB_OUTPUT"
         elif [[ ${GITHUB_REF} = refs/heads/* ]]; then # branch, e.g. master, source etc
-          echo "::set-output name=SRC_BRANCH::${GITHUB_REF#refs/heads/}"
+          # workflow_dispatch also uses refs/heads/<selected branch>.
+          echo "SRC_BRANCH=${GITHUB_REF#refs/heads/}" >> "$GITHUB_OUTPUT"
+        else
+          echo '::error::Deployment requires a branch or pull request.'
+          exit 1
         fi
-        echo "::set-output name=DEPLOY_BRANCH::gh-pages"
-    - name: Deploy website 
-      run:  yes | bash bin/deploy --verbose ${{ steps.setup.outputs.NO_PUSH }}
-                    --src ${{ steps.setup.outputs.SRC_BRANCH }} 
-                    --deploy ${{ steps.setup.outputs.DEPLOY_BRANCH }} 
+        echo 'DEPLOY_BRANCH=gh-pages' >> "$GITHUB_OUTPUT"
+    - name: Deploy website
+      env:
+        SRC_BRANCH: ${{ steps.setup.outputs.SRC_BRANCH }}
+        DEPLOY_BRANCH: ${{ steps.setup.outputs.DEPLOY_BRANCH }}
+        NO_PUSH: ${{ steps.setup.outputs.NO_PUSH }}
+      shell: bash
+      run: |
+        args=(--verbose --src "$SRC_BRANCH" --deploy "$DEPLOY_BRANCH")
+        if [[ "$NO_PUSH" == '--no-push' ]]; then
+          args+=(--no-push)
+        fi
+        bash bin/deploy "${args[@]}" <<< 'yes'

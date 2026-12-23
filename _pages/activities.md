@@ -98,5 +98,6 @@ activity_dashboard: true
       <span id="activity-map-description" class="sr-only">A zoomable route-density map following running and cycling GPS traces.</span>
     </div>
     <noscript><p class="activity-map-fallback">Enable JavaScript to view the activity map.</p></noscript>
+    <p class="activity-map-fallback">Routes are simplified, with all portions within 300 m of each activity's start or end hidden, including later passes through those areas. Totals include activities whose routes are hidden. Data refreshes monthly, with a three-day publication delay.</p>
   </section>
 </div>

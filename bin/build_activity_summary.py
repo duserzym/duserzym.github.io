@@ -2,7 +2,10 @@
 """Create a public, privacy-reduced activity summary from COROS FIT exports.
 
 The generated JSON contains annual and daily totals plus simplified
-running/cycling route geometry. Times of day, heart rate, pace, speed, elevation,
+running/cycling route geometry. All portions within 300 m of each route's start
+or end are hidden, including later passes and crossings between sparse points.
+Trimming precedes simplification; simplified edges are checked again.
+Times of day, heart rate, pace, speed, elevation,
 device identifiers, and individual activity details are never written.
 """
 
@@ -15,20 +18,133 @@ import math
 import os
 import warnings
 from collections import defaultdict
-from datetime import date
+from datetime import date, timezone
 from pathlib import Path
-
-import fitdecode
-
 
 ROUTE_TOLERANCE_DEGREES = 0.00012
 MAX_ROUTE_JUMP_METERS = 1500
+ROUTE_PRIVACY_METERS = 300
+EARTH_RADIUS_METERS = 6371000
 warnings.filterwarnings("ignore", message="invalid field size.*", category=UserWarning)
 SPORTS = {
     "running": "run",
     "swimming": "swim",
     "cycling": "ride",
 }
+
+
+def privacy_description() -> dict:
+    return {
+        "routeToleranceDegrees": ROUTE_TOLERANCE_DEGREES,
+        "description": (
+            "Routes are simplified GPS traces with all portions within 300 m of "
+            "each activity's start or end removed, including later passes and "
+            "crossings between points. Calendar totals are date-level only; "
+            "times of day, sensor values, and activity identifiers are not published."
+        ),
+    }
+
+
+def _unit_vector(point):
+    lon, lat = map(math.radians, point)
+    return (math.cos(lat) * math.cos(lon), math.cos(lat) * math.sin(lon), math.sin(lat))
+
+
+def _dot(a, b):
+    return sum(x * y for x, y in zip(a, b))
+
+
+def _clip_edge(first, last, centers):
+    """Return visible pieces of a great-circle edge outside endpoint circles.
+
+    A two metre outward margin protects against five-decimal rounding. Solve
+    circle intersections on the sphere, so sparse edges and loops cannot bridge
+    hidden areas. No original endpoints or other metadata are retained.
+    """
+    a, b = _unit_vector(first), _unit_vector(last)
+    angle = math.atan2(math.sqrt(sum((x - y) ** 2 for x, y in zip(a, b))) / 2,
+                       math.sqrt(sum((x + y) ** 2 for x, y in zip(a, b))) / 2) * 2
+    if angle < 1e-12 or angle >= math.pi - 1e-9:
+        return []
+    tangent = tuple((y - x * math.cos(angle)) / math.sin(angle) for x, y in zip(a, b))
+    threshold = math.cos((ROUTE_PRIVACY_METERS + 2) / EARTH_RADIUS_METERS)
+    circles = [_unit_vector(center) for center in centers]
+    breaks = [0.0, angle]
+    for center in circles:
+        along, across = _dot(a, center), _dot(tangent, center)
+        magnitude = math.hypot(along, across)
+        if magnitude < threshold:
+            continue
+        phase = math.atan2(across, along)
+        width = math.acos(min(1.0, threshold / magnitude))
+        for turn in (-2 * math.pi, 0, 2 * math.pi):
+            for root in (phase - width + turn, phase + width + turn):
+                if 0 < root < angle:
+                    breaks.append(root)
+    breaks = sorted(set(breaks))
+
+    def vector(position):
+        return tuple(x * math.cos(position) + y * math.sin(position) for x, y in zip(a, tangent))
+
+    def point(position):
+        if position == 0:
+            return list(first)
+        if position == angle:
+            return list(last)
+        x, y, z = vector(position)
+        return [math.degrees(math.atan2(y, x)), math.degrees(math.atan2(z, math.hypot(x, y)))]
+
+    return [
+        (point(left), point(right))
+        for left, right in zip(breaks, breaks[1:])
+        if all(_dot(vector((left + right) / 2), center) < threshold for center in circles)
+    ]
+
+
+def trim_routes(segments, centers=None):
+    """Clip every segment against the original start/end radius, preserving gaps.
+
+    Call once when migrating existing geometry. Reapplying with newly inferred
+    centers would progressively shorten routes. The builder supplies the same
+    original centers before and after simplification.
+    """
+    segments = [segment for segment in segments if len(segment) >= 2]
+    if not segments:
+        return []
+    if centers is None:
+        centers = (segments[0][0], segments[-1][-1])
+    result = []
+    for segment in segments:
+        current = []
+        for first, last in zip(segment, segment[1:]):
+            pieces = _clip_edge(first, last, centers)
+            if not pieces and current:
+                result.append(current)
+                current = []
+            for left, right in pieces:
+                if current and current[-1] != left:
+                    result.append(current)
+                    current = []
+                if not current:
+                    current.append(left)
+                current.append(right)
+        if len(current) >= 2:
+            result.append(current)
+    return result
+
+
+def rounded_route_segments(segments):
+    """Round public coordinates and discard pieces collapsed by rounding."""
+    result = []
+    for segment in segments:
+        rounded = []
+        for lon, lat in segment:
+            point = [round(lon, 5), round(lat, 5)]
+            if not rounded or rounded[-1] != point:
+                rounded.append(point)
+        if len(rounded) >= 2:
+            result.append(rounded)
+    return result
 
 
 def point_segment_distance_squared(point, start, end) -> float:
@@ -78,7 +194,7 @@ def simplify_route(points: list[tuple[float, float]]) -> list[list[float]]:
 
 
 def distance_meters(first, second) -> float:
-    """Haversine distance used only to split implausible GPS jumps."""
+    """Haversine distance in metres."""
     lon1, lat1 = map(math.radians, first)
     lon2, lat2 = map(math.radians, second)
     delta_lon = lon2 - lon1
@@ -101,11 +217,22 @@ def route_segments(points: list[tuple[float, float]]) -> list[list[list[float]]]
 
     if len(current) >= 2:
         segments.append(current)
-    return [simplify_route(segment) for segment in segments]
+    if not segments:
+        return []
+    centers = (points[0], points[-1])
+    visible = trim_routes(segments, centers)
+    simplified = [simplify_route(segment) for segment in visible]
+    return rounded_route_segments(trim_routes(simplified, centers))
 
 
-def parse_fit(path_string: str) -> dict | None:
-    """Read one FIT file and return only fields allowed in the public output."""
+def parse_fit(path_string: str, *, activity_date: date | None = None) -> dict | None:
+    """Read FIT data; _start_time is transient and must never be serialized.
+
+    The original CLI retains FIT/UTC calendar dates. The sync supplies the
+    API's activity-local date explicitly (which can differ around midnight).
+    """
+    import fitdecode
+
     path = Path(path_string)
     session = None
     gps_points: list[tuple[float, float]] = []
@@ -130,11 +257,15 @@ def parse_fit(path_string: str) -> dict | None:
                     if sport not in SPORTS:
                         continue
                     started = frame.get_value("start_time", fallback=None)
+                    if started is not None and started.tzinfo is None:
+                        started = started.replace(tzinfo=timezone.utc)
+                    local_day = activity_date or (started.date() if started else None)
                     distance = frame.get_value("total_distance", fallback=0) or 0
                     session = {
                         "sport": SPORTS[sport],
-                        "year": getattr(started, "year", None),
-                        "date": started.date().isoformat() if started else None,
+                        "year": local_day.year if local_day else None,
+                        "date": local_day.isoformat() if local_day else None,
+                        "_start_time": started.astimezone(timezone.utc) if started else None,
                         "distance_km": float(distance),
                     }
 
@@ -230,13 +361,7 @@ def build_summary(input_directory: Path, workers: int) -> tuple[dict, int, int, 
         "totals": totals,
         "daily": daily,
         "routes": routes,
-        "privacy": {
-            "routeToleranceDegrees": ROUTE_TOLERANCE_DEGREES,
-            "description": (
-                "Routes are simplified GPS traces. Calendar totals are date-level only; "
-                "times of day, sensor values, and activity identifiers are not published."
-            ),
-        },
+        "privacy": privacy_description(),
     }
     return summary, len(paths), len(parsed), len(errors)
 

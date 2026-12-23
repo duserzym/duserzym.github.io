@@ -147,6 +147,9 @@ kramdown:
 include: ['_pages']
 exclude:
   - bin
+  - tests
+  - requirements-activity-test.txt
+  - CODEX_REPORT.md
   - Gemfile
   - Gemfile.lock
   - vendor
