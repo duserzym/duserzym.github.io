@@ -2,7 +2,7 @@
 <article class="software-card software-card-linked">
   <span class="software-card-top"><span class="section-kicker">{{ project.label }}</span></span>
   <span class="software-card-identity">
-    <img class="software-card-icon" src="{{ project.icon | relative_url }}" alt="{{ project.icon_alt | default: '' | escape }}" width="64" height="64" loading="lazy">
+    <img class="software-card-icon" {% include image_source.html path=project.icon sizes="64px" %} alt="{{ project.icon_alt | default: '' | escape }}" width="64" height="64" loading="lazy">
     <h{{ include.heading_level | default: 3 }}><a href="{{ project.url }}">{{ project.name }}</a></h{{ include.heading_level | default: 3 }}>
   </span>
   <p>{{ project.description }}</p>
@@ -23,7 +23,7 @@
 <a class="software-card" href="{{ project.url }}">
   <span class="software-card-top"><span class="section-kicker">{{ project.label }}</span><span class="software-card-arrow" aria-hidden="true">↗</span></span>
   <span class="software-card-identity">
-    <img class="software-card-icon" src="{{ project.icon | relative_url }}" alt="{{ project.icon_alt | default: '' | escape }}" width="64" height="64" loading="lazy">
+    <img class="software-card-icon" {% include image_source.html path=project.icon sizes="64px" %} alt="{{ project.icon_alt | default: '' | escape }}" width="64" height="64" loading="lazy">
     <h{{ include.heading_level | default: 3 }}>{{ project.name }}</h{{ include.heading_level | default: 3 }}>
   </span>
   <p>{{ project.description }}</p>

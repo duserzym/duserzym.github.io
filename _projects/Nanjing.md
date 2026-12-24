@@ -24,10 +24,10 @@ related_publications:
 
 <div class="row">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/nanjing/lotus-flower-3.jpg" title="Lotus flower" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nanjing/lotus-flower-3.jpg" title="Lotus flower" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/nanjing/lotus-leaf.jpg" title="Lotus leaf" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nanjing/lotus-leaf.jpg" title="Lotus leaf" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 

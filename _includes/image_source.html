@@ -1,0 +1,19 @@
+{%- comment -%}
+  Attributes that let the browser pick a suitably sized copy of a photo. Use inside an <img> tag:
+
+    <img {% raw %}{% include image_source.html path="assets/img/a.jpg" sizes="50vw" %}{% endraw %} alt="">
+
+  path   the original photo
+  sizes  how wide the photo is shown (HTML `sizes` syntax)
+
+  Without JavaScript or `srcset`, the browser still gets a resized copy. The original is
+  used only when a copy cannot be loaded or no copies exist for that file type.
+{%- endcomment -%}
+{%- assign img_ext = include.path | split: "." | last -%}
+{%- if site.responsive_images.enabled and site.responsive_images.formats contains img_ext -%}
+{%- assign img_suffix = img_ext | prepend: "." -%}
+{%- assign img_base = include.path | remove: img_suffix | relative_url -%}
+src="{{ img_base }}-{{ site.responsive_images.widths[1] }}.webp" srcset="{% for w in site.responsive_images.widths %}{{ img_base }}-{{ w }}.webp {{ w }}w{% unless forloop.last %}, {% endunless %}{% endfor %}" sizes="{{ include.sizes }}" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='{{ include.path | relative_url | replace: "'", "%27" }}'"
+{%- else -%}
+src="{{ include.path | relative_url }}"
+{%- endif -%}

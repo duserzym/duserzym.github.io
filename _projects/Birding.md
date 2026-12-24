@@ -12,19 +12,19 @@ category: fun
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/birding/hummingbird.jpg" title="hummingbird" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/hummingbird.jpg" title="hummingbird" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/birding/hummingbird-2.jpg" title="hummingbird" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/hummingbird-2.jpg" title="hummingbird" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/birding/hummingbird-3.jpg" title="hummingbird" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/hummingbird-3.jpg" title="hummingbird" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/birding/hummingbird-4.jpg" title="hummingbird" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/hummingbird-4.jpg" title="hummingbird" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 
@@ -49,7 +49,7 @@ category: fun
     <div class="col-sm-2">
     </div>
     <div class="col-sm-8">
-      {% include figure.html path="assets/img/projects/birding/bushtit.jpg" title="bushtit" class="img-fluid rounded z-depth-1" %}
+      {% include figure.html path="assets/img/projects/birding/bushtit.jpg" title="bushtit" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-3">
     </div>
@@ -65,7 +65,7 @@ category: fun
     <div class="col-sm-2">
     </div>
     <div class="col-sm-8">
-        {% include figure.html path="assets/img/projects/birding/burrowing-owl.jpg" title="burrowing owl" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/burrowing-owl.jpg" title="burrowing owl" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-3">
     </div>
@@ -107,7 +107,7 @@ category: fun
     <div class="col-sm-2">
     </div>
     <div class="col-sm-8">
-        {% include figure.html path="assets/img/projects/birding/song-sparrow.jpg" title="song sparrow" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/song-sparrow.jpg" title="song sparrow" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-3">
     </div>
@@ -143,10 +143,10 @@ category: fun
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/birding/oriental-magpie.jpg" title="oriental magpie" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/oriental-magpie.jpg" title="oriental magpie" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/birding/oriental-magpie-2.jpg" title="oriental magpie" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/oriental-magpie-2.jpg" title="oriental magpie" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 
@@ -159,7 +159,7 @@ category: fun
     <div class="col-sm-2">
     </div>
     <div class="col-sm-8">
-        {% include figure.html path="assets/img/projects/birding/cedar-waxwing.jpg" title="cedar waxwing" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/cedar-waxwing.jpg" title="cedar waxwing" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-3">
     </div>
@@ -173,18 +173,18 @@ category: fun
 <div class="container">
   <div class="row">
     <div class="col">
-        {% include figure.html path="assets/img/projects/birding/oak-titmouse.jpg" title="oak titmouse" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/oak-titmouse.jpg" title="oak titmouse" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/birding/downy-woodpecker.jpg" title="downy woodpecker" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/downy-woodpecker.jpg" title="downy woodpecker" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="w-100">
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/birding/blue-bird.jpg" title="blue bird" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/blue-bird.jpg" title="blue bird" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/birding/robin.jpg" title="robin" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/robin.jpg" title="robin" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
   </div>
 </div>
@@ -205,10 +205,10 @@ category: fun
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/birding/baby-common-moorhen.jpg" title="baby common moorhen" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/baby-common-moorhen.jpg" title="baby common moorhen" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/birding/light-vented-bulbul.jpg" title="light-vented bulbul" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/light-vented-bulbul.jpg" title="light-vented bulbul" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 
@@ -219,18 +219,18 @@ category: fun
 <div class="container">
   <div class="row">
     <div class="col">
-        {% include figure.html path="assets/img/projects/birding/yellowthroat.jpg" title="yellowthroat" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/yellowthroat.jpg" title="yellowthroat" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/birding/goldfinch.jpg" title="goldfinch" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/goldfinch.jpg" title="goldfinch" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="w-100">
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/birding/red-winged-blackbird.jpg" title="red winged blackbird" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/red-winged-blackbird.jpg" title="red winged blackbird" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/birding/cardinal.jpg" title="cardinal" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/cardinal.jpg" title="cardinal" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
   </div>
 </div>
@@ -300,7 +300,7 @@ category: fun
     <div class="col-sm-2">
     </div>
     <div class="col-sm-8">
-        {% include figure.html path="assets/img/projects/birding/rose-breasted-grosbeak.jpg" title="Rose-breasted Grosbeak" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/rose-breasted-grosbeak.jpg" title="Rose-breasted Grosbeak" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-3">
     </div>
@@ -313,6 +313,6 @@ category: fun
 
 <div class="row justify-content-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/birding/hawk-among-autumn-leaves.jpg" title="Hawk among autumn leaves" alt="Hawk perched on a branch surrounded by yellow and green autumn leaves" width="2048" height="2048" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/birding/hawk-among-autumn-leaves.jpg" title="Hawk among autumn leaves" alt="Hawk perched on a branch surrounded by yellow and green autumn leaves" width="2048" height="2048" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
 </div>

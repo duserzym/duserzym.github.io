@@ -35,10 +35,10 @@ related_publications:
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/california/foggy-time.jpg" title="Foggy time" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/california/foggy-time.jpg" title="Foggy time" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/california/foggy-time-2.jpg" title="Foggy time" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/california/foggy-time-2.jpg" title="Foggy time" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 
@@ -57,10 +57,10 @@ related_publications:
 
 <div class="row align-items-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/california/san-francisco-golden-gate-park-beach.jpg" title="San Francisco Golden Gate Park beach" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/california/san-francisco-golden-gate-park-beach.jpg" title="San Francisco Golden Gate Park beach" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/california/san-francisco-golden-gate-park-beach-2.jpg" title="San Francisco Golden Gate Park beach" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/california/san-francisco-golden-gate-park-beach-2.jpg" title="San Francisco Golden Gate Park beach" class="img-fluid rounded z-depth-1" cols=4 %}
     </div>
 </div>
 
@@ -85,10 +85,10 @@ related_publications:
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/california/mt-diablo-sunset-view.jpg" title="Mt. Diablo sunset view" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/california/mt-diablo-sunset-view.jpg" title="Mt. Diablo sunset view" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/california/mt-diablo-sunset-view-2.jpg" title="Mt. Diablo sunset view" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/california/mt-diablo-sunset-view-2.jpg" title="Mt. Diablo sunset view" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 

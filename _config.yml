@@ -162,7 +162,6 @@ plugins:
   - jekyll-diagrams
   - jekyll-email-protect
   - jekyll-feed
-  - jekyll-imagemagick
   - jekyll-minifier
   - jekyll-paginate-v2
   - jekyll/scholar
@@ -241,21 +240,14 @@ filtered_bibtex_keywords: [abbr, abstract, arxiv, bibtex_show, html, pdf, select
 # Responsive WebP Images
 # -----------------------------------------------------------------------------
 
-imagemagick:
-  enabled: true # enables responsive images for your site (recomended, see https://github.com/alshedivat/al-folio/issues/537)
-  widths:
-    - 480
-    - 800
-    - 1400
-  input_directories:
-    - assets/img/
-  input_formats:
-    - ".jpg"
-    - ".jpeg"
-    - ".png"
-    - ".tiff"
-  output_formats:
-    webp: "-quality 75%"
+# Resized copies are made at build time by _plugins/responsive-images.rb, which needs
+# libvips (`vipsthumbnail`). Photos display at up to 944px, so 1920 covers high-density screens.
+responsive_images:
+  enabled: true
+  directory: assets/img
+  widths: [480, 960, 1400, 1920] # the second one is used by browsers without srcset
+  formats: [jpg, jpeg, png, tiff]
+  quality: 82
 
 # -----------------------------------------------------------------------------
 # Jekyll Diagrams

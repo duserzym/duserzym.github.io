@@ -68,8 +68,6 @@ GEM
     jekyll-email-protect (1.1.0)
     jekyll-feed (0.17.0)
       jekyll (>= 3.7, < 5.0)
-    jekyll-imagemagick (1.4.0)
-      jekyll (>= 3.4)
     jekyll-minifier (0.1.10)
       cssminify2 (~> 2.0)
       htmlcompressor (~> 0.4)
@@ -158,7 +156,6 @@ DEPENDENCIES
   jekyll-diagrams
   jekyll-email-protect
   jekyll-feed
-  jekyll-imagemagick
   jekyll-minifier
   jekyll-paginate-v2
   jekyll-scholar

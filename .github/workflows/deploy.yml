@@ -37,6 +37,9 @@ jobs:
         bundler-cache: true
     - name: Install deps
       run: |
+        # vipsthumbnail resizes the photos (_plugins/responsive-images.rb)
+        sudo apt-get update
+        sudo apt-get install -y --no-install-recommends libvips-tools
         npm install -g mermaid.cli
     - name: Setup deploy options
       id: setup

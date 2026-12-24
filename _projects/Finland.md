@@ -47,10 +47,10 @@ related_publications:
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/finland/street_view.jpg" title="Street view" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/finland/street_view.jpg" title="Street view" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/finland/clock_tower.jpg" title="Clock tower" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/finland/clock_tower.jpg" title="Clock tower" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 

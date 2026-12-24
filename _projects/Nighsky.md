@@ -24,18 +24,18 @@ category: fun
 <div class="container">
   <div class="row">
     <div class="col">
-        {% include figure.html path="assets/img/projects/nighsky/moon-and-mars.jpg" title="Moon and Mars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/moon-and-mars.jpg" title="Moon and Mars" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/nighsky/moon-and-mars-2.jpg" title="Moon and Mars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/moon-and-mars-2.jpg" title="Moon and Mars" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="w-100">
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/nighsky/full-moon.jpg" title="Full Moon" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/full-moon.jpg" title="Full Moon" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/nighsky/full-moon-2.jpg" title="Full Moon" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/full-moon-2.jpg" title="Full Moon" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
   </div>
 </div>
@@ -46,10 +46,10 @@ category: fun
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/new-moon.jpg" title="new moon" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/new-moon.jpg" title="new moon" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/new-moon-2.jpg" title="new moon" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/new-moon-2.jpg" title="new moon" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 
@@ -104,37 +104,37 @@ category: fun
 
 <div class="row align-items-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-2.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-2.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" cols=4 %}
     </div>
 </div>
 
 <div class="row align-items-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-3.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-3.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-4.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-4.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" cols=4 %}
     </div>
 </div>
 
 <div class="row align-items-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-5.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-5.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-6.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-6.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" cols=4 %}
     </div>
 </div>
 
 <div class="row align-items-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-7.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-7.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-8.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/camping-under-the-stars-8.jpg" title="camping under the stars" class="img-fluid rounded z-depth-1" cols=4 %}
     </div>
 </div>
 
@@ -212,10 +212,10 @@ category: fun
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/aurora-10.jpg" title="aurora" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/aurora-10.jpg" title="aurora" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/nighsky/aurora-11.jpg" title="aurora" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/nighsky/aurora-11.jpg" title="aurora" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 

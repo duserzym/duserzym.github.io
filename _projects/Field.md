@@ -21,10 +21,10 @@ category: fun
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/field/merced-foram.jpg" title="Merced foram" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/field/merced-foram.jpg" title="Merced foram" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/field/merced-foram-2.jpg" title="Merced foram" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/field/merced-foram-2.jpg" title="Merced foram" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 

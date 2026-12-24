@@ -2,6 +2,15 @@
 
 This website is based on al-folio.
 
+## Photos
+
+Add full-size photos under `assets/img/` and use `figure.html` (or `image_source.html` inside an
+`<img>` tag). The build makes resized WebP copies and visitors download the one that fits their
+screen. For a photo in a narrower column, pass its width in twelfths, for example `cols=6`.
+
+Building needs `vipsthumbnail`: `sudo apt install libvips-tools` or `brew install vips`. To preview
+without it, run `bundle exec jekyll serve --config _config.yml,_config_preview.yml`.
+
 ## Activity updates
 
 Connect COROS in intervals.icu **Settings**, then add the intervals.icu API key

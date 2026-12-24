@@ -66,10 +66,10 @@ related_publications:
 
 <div class="row align-items-center">
     <div class="col-sm-8 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/minnesota/post-thunderstorm-3.jpg" title="post-thunderstorm" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/minnesota/post-thunderstorm-3.jpg" title="post-thunderstorm" class="img-fluid rounded z-depth-1" cols=8 %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.html path="assets/img/projects/minnesota/rainbow-air-plane-and-baloon.jpg" title="rainbow, air plane, and baloon" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/minnesota/rainbow-air-plane-and-baloon.jpg" title="rainbow, air plane, and baloon" class="img-fluid rounded z-depth-1" cols=4 %}
     </div>
 </div>
 
@@ -128,18 +128,18 @@ related_publications:
 <div class="container">
   <div class="row">
     <div class="col">
-        {% include figure.html path="assets/img/projects/minnesota/2024-minnesota-winter.jpg" title="2024 Minnesota winter" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/minnesota/2024-minnesota-winter.jpg" title="2024 Minnesota winter" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/minnesota/2024-minnesota-winter-2.jpg" title="2024 Minnesota winter" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/minnesota/2024-minnesota-winter-2.jpg" title="2024 Minnesota winter" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="w-100">
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/minnesota/2024-minnesota-winter-3.jpg" title="2024 Minnesota winter" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/minnesota/2024-minnesota-winter-3.jpg" title="2024 Minnesota winter" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
     <div class="col">
-        {% include figure.html path="assets/img/projects/minnesota/2024-minnesota-winter-4.jpg" title="2024 Minnesota winter" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/minnesota/2024-minnesota-winter-4.jpg" title="2024 Minnesota winter" class="img-fluid rounded z-depth-1" sizes="(min-width: 1000px) 457px, 50vw" %}
     </div>
   </div>
 </div>

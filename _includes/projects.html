@@ -9,6 +9,7 @@
         {%- if project.img %}
         {%- include figure.html
           path=project.img
+          sizes="(min-width: 768px) 240px, 100vw"
           alt="project thumbnail" -%}
         {%- endif %}
         <div class="card-body">
