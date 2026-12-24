@@ -6,7 +6,7 @@ title: blank # the website title (if blank, full name will be used instead)
 first_name: Yiming
 middle_name: 
 last_name: Zhang
-email: yimingzhang@berkeley.edu
+email: yiming-z@umn.edu # public contact email (blank hides the email link)
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
   Yiming Zhang's research in paleomagnetism, rock magnetism, geochronology, and ancient Earth history.
 footer_text: >
@@ -58,7 +58,7 @@ gitlab_username: # your GitLab user name
 twitter_username: # your Twitter handle
 linkedin_username: # your LinkedIn user name
 scholar_userid: # your Google Scholar ID
-orcid_id: oooo-0002-1407-302X # your ORCID ID
+orcid_id: 0000-0002-1407-302X # your ORCID ID
 medium_username: # your Medium username
 quora_username: # your Quora username
 publons_id: # your ID on Publons
