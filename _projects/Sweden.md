@@ -29,10 +29,10 @@ related_publications:
 
 <div class="row align-items-center">
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/sweden/coffee_shop.jpg" title="Coffee shop" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/sweden/coffee_shop.jpg" title="Coffee shop" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
     <div class="col-sm-6 mt-md-0">
-        {% include figure.html path="assets/img/projects/sweden/midsommar_holiday'.jpg" title="Midsommar holiday" class="img-fluid rounded z-depth-1" %}
+        {% include figure.html path="assets/img/projects/sweden/midsommar_holiday'.jpg" title="Midsommar holiday" class="img-fluid rounded z-depth-1" cols=6 %}
     </div>
 </div>
 

@@ -31,7 +31,7 @@ layout: default
 
     <figure class="hero-portrait">
       <div class="portrait-frame">
-        <img src="{{ '/assets/img/profile-photo.jpg' | relative_url }}" alt="Yiming Zhang outdoors">
+        <img {% include image_source.html path="assets/img/profile-photo.jpg" sizes="(min-width: 768px) 320px, 100vw" %} alt="Yiming Zhang outdoors">
       </div>
     </figure>
   </section>

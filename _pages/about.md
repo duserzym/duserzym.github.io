@@ -67,7 +67,7 @@ nav: false
 </section>
 
 <a id="photography" class="lake-photo-link" data-toc-label="Photography" href="{{ '/projects/Minnesota/' | relative_url }}" aria-label="View Lake Superior summer 2026 in the Minnesota photography gallery">
-  <img src="{{ '/assets/img/projects/minnesota/lake-superior-summer-2026.jpg' | relative_url }}" alt="Lake Superior on a summer day in 2026">
+  <img {% include image_source.html path="assets/img/projects/minnesota/lake-superior-summer-2026.jpg" sizes="(min-width: 1000px) 944px, 100vw" %} alt="Lake Superior on a summer day in 2026">
   <span class="lake-photo-caption">
     <span>Lake Superior summer 2026</span>
     <span>View photograph →</span>

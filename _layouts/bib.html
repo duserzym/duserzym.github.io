@@ -7,7 +7,8 @@
           {% if entry.preview contains '://' -%}
           <img class="preview z-depth-1 rounded" src="{{ entry.preview }}" alt="{{ entry.title }} publication preview" loading="lazy" decoding="async">
           {%- else -%}
-          <img class="preview z-depth-1 rounded" src="{{ entry.preview | prepend: '/assets/img/publication_preview/' | relative_url }}" alt="{{ entry.title }} publication preview" loading="lazy" decoding="async">
+          {%- assign preview_path = entry.preview | prepend: '/assets/img/publication_preview/' -%}
+          <img class="preview z-depth-1 rounded" {% include image_source.html path=preview_path sizes="170px" %} alt="{{ entry.title }} publication preview" loading="lazy" decoding="async">
           {%- endif -%}
         {%- elsif entry.abbr -%}
           {%- if site.data.venues[entry.abbr] -%}

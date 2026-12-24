@@ -1,5 +1,5 @@
-# Local preview override for machines without ImageMagick's `convert` binary.
-imagemagick:
+# Local preview override for machines without libvips' `vipsthumbnail` binary.
+responsive_images:
   enabled: false
 
 # Keep local previews deterministic and offline.

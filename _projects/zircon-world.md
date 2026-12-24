@@ -13,7 +13,7 @@ permalink: /projects/zircon-world/
   <h2 id="original-photo">Original photograph</h2>
   <figure class="mt-3">
     <a href="{{ '/assets/img/projects/zircon-world/original-full.png' | relative_url }}" aria-label="Open the full-size original photograph">
-      <img class="img-fluid rounded d-block mx-auto" src="{{ '/assets/img/projects/zircon-world/original-full.png' | relative_url }}" width="4974" height="2737" alt="Hand-drawn zircon cartoons on yellow sticky notes arranged on a wall around a handwritten Zircon World title.">
+      <img class="img-fluid rounded d-block mx-auto" {% include image_source.html path="assets/img/projects/zircon-world/original-full.png" sizes="(min-width: 1000px) 944px, 100vw" %} width="4974" height="2737" alt="Hand-drawn zircon cartoons on yellow sticky notes arranged on a wall around a handwritten Zircon World title.">
     </a>
   </figure>
 </section>
