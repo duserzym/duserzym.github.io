@@ -1,2 +1,0 @@
--r requirements-activity.txt
-pytest==8.3.4
